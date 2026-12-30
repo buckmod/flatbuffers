@@ -1,0 +1,9 @@
+include "point.fbs";
+
+namespace sample;
+
+table Message {
+  position:Point;
+}
+
+root_type Message;
